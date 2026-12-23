@@ -14,7 +14,7 @@ const EVENT_CONFIG = {
   phone: '0379587911',
   // (Tuỳ chọn) Đường dẫn file nhạc nền MP3 của bạn, ví dụ: 'assets/audio/background.mp3'
   // Để trống '' để dùng giai điệu piano nhẹ nhàng (Web Audio API) mặc định, không phát sinh lỗi 404.
-  musicFile: 'assets/audio/haruharubigbang.mp3',
+  musicFile: 'assets/audio/cohenvoithanhxuan.mp3',
   description:
     'Phúc xin cảm ơn và trân trọng bạn đã dành chút thời gian quý báu của mình đến tham dự buổi lễ tốt nghiệp của mình ngày hôm nay. Liên hệ: 0379587911.',
 };
