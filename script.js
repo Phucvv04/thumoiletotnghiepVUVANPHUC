@@ -7,8 +7,8 @@ const EVENT_CONFIG = {
   university: 'Trường Đại học Công nghệ GTVT',
   major: 'Ngành Hệ thống thông tin (2022 – 2026)',
   // Thời gian theo múi giờ Việt Nam (UTC+7)
-  dateISO: '2026-12-26T09:30:00+07:00',
-  endISO: '2026-12-26T12:00:00+07:00',
+  dateISO: '2026-12-26T15:30:00+07:00',
+  endISO: '2026-12-26T17:00:00+07:00',
   location: 'Hội trường lớn tòa A2, Trường Đại học Công nghệ GTVT',
   mapsUrl: 'https://maps.app.goo.gl/qaKVdRXpxQG6GkcV6',
   phone: '0379587911',
