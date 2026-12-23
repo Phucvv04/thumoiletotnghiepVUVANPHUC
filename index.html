@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thiệp Mời Lễ Tốt Nghiệp — Vũ Văn Phúc | 26.12.2026</title>
+  <meta name="description" content="Trân trọng kính mời bạn đến tham dự Lễ Tốt Nghiệp của Vũ Văn Phúc — Trường Đại học Công nghệ Giao thông vận tải, ngành Hệ thống thông tin (2022–2026), lúc 09:30 ngày 26/12/2026 tại Hội trường lớn tòa A2." />
+  <meta name="theme-color" content="#1B2A4A" />
+
+  <!-- Open Graph (khi chia sẻ link lên Facebook / Zalo / Messenger) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Thiệp Mời Lễ Tốt Nghiệp — Vũ Văn Phúc" />
+  <meta property="og:description" content="09:30 · Thứ Bảy, 26/12/2026 | Hội trường lớn tòa A2 — Trường Đại học Công nghệ Giao thông vận tải" />
+  <meta property="og:image" content="assets/images/hero-graduation.jpg" />
+
+  <!-- Google Fonts: Hỗ trợ đầy đủ dấu tiếng Việt -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B2A4A'/%3E%3Cpath d='M32 14L8 25l24 11 24-11L32 14zm-16 18v11c0 3 7.2 7 16 7s16-4 16-7V32l-16 7-16-7z' fill='%23C5A059'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Thanh tiến trình cuộn trang tinh tế ở mép trên -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Lớp họa tiết giấy mỹ thuật siêu nhẹ -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       THANH ĐIỀU HƯỚNG (Navigation)
+       ========================================================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Về đầu trang">
+        <span class="brand-monogram" aria-hidden="true">VVP</span>
+        <span class="brand-text">Graduation 2026</span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="Điều hướng chính">
+        <a href="#invitation" class="nav-link">Lời mời</a>
+        <a href="#countdown" class="nav-link">Đếm ngược</a>
+        <a href="#details" class="nav-link">Lịch trình</a>
+        <a href="#contact" class="nav-link">Liên hệ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Mở menu điều hướng"
+          aria-expanded="false"
+          aria-controls="siteNav"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         1. HERO SECTION (Màn hình mở đầu)
+         👉 Thay ảnh đại diện tốt nghiệp tại: assets/images/hero-graduation.jpg
+         👉 Sửa tên, trường, ngành, ngày giờ tại các thẻ bên dưới
+         ========================================================= -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-ornament hero-bg-ornament--left" aria-hidden="true"></div>
+      <div class="hero-bg-ornament hero-bg-ornament--right" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <!-- Cột nội dung chữ -->
+        <div class="hero-content">
+          <div class="hero-eyebrow reveal">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <span>Trân trọng kính mời</span>
+            <span class="eyebrow-line" aria-hidden="true"></span>
+          </div>
+
+          <!-- Tiêu đề chính -->
+          <p class="hero-ceremony reveal reveal-delay-1">Graduation Ceremony</p>
+
+          <!-- Tên tân cử nhân -->
+          <h1 class="hero-name reveal reveal-delay-1">
+            Vũ Văn Phúc
+          </h1>
+
+          <!-- Trường, ngành, niên khóa -->
+          <div class="hero-meta reveal reveal-delay-2">
+            <p class="hero-university">Trường Đại học Công nghệ Giao thông vận tải</p>
+            <p class="hero-major">Ngành Hệ thống thông tin  <br>  Niên khóa 2022 – 2026</p>
+          </div>
+
+          <!-- Điểm nhấn ngày & giờ -->
+          <div class="hero-date-strip reveal reveal-delay-2" aria-label="Thời gian tổ chức">
+            <div class="date-cell">
+              <span class="date-label">Giờ bắt đầu</span>
+              <strong class="date-value">09:30</strong>
+            </div>
+            <span class="date-divider" aria-hidden="true"></span>
+            <div class="date-cell date-cell--main">
+              <span class="date-label">Thứ Bảy</span>
+              <strong class="date-value">26 . 12 . 2026</strong>
+            </div>
+            <span class="date-divider date-divider--venue" aria-hidden="true"></span>
+            <div class="date-cell date-cell--venue">
+              <span class="date-label">Địa điểm</span>
+              <strong class="date-value">Hội trường lớn - Cơ sở Hà Nội</strong>
+            </div>
+          </div>
+
+          <!-- Nút hành động -->
+          <div class="hero-actions reveal reveal-delay-3">
+            <button type="button" class="btn btn-primary" id="openInviteBtn">
+              <span>Mở thiệp mời</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14M5 12l7 7 7-7" />
+              </svg>
+            </button>
+            <a
+              href="https://maps.app.goo.gl/qaKVdRXpxQG6GkcV6"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>Chỉ đường</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Cột ảnh đại diện tốt nghiệp (Khung vòm cổ điển) -->
+        <div class="hero-visual reveal reveal-delay-2">
+          <div class="portrait-frame">
+            <div class="portrait-arch-outline" aria-hidden="true"></div>
+            <div class="portrait-arch">
+              <!-- 👉 THAY ẢNH TỐT NGHIỆP CỦA BẠN TẠI ĐÂY -->
+              <img
+                src="assets/images/ảnhtn2.jpg"
+                alt="Ảnh đại diện lễ tốt nghiệp của Vũ Văn Phúc"
+                class="portrait-img"
+                width="600"
+                height="800"
+              />
+            </div>
+
+            <!-- Huy hiệu con dấu Class of 2026 -->
+            <div class="seal-badge" aria-label="Khóa tốt nghiệp 2026">
+              <div class="seal-badge-inner">
+                <span class="seal-top">Class of</span>
+                <strong class="seal-year">2026</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gợi ý cuộn xuống -->
+      <a href="#invitation" class="scroll-cue" aria-label="Cuộn xuống xem lời mời">
+        <span class="scroll-cue-line"></span>
+      </a>
+    </section>
+
+    <!-- =========================================================
+         2. LỜI MỜI (Invitation Message)
+         👉 Sửa nội dung bức thư gửi gia đình, thầy cô, bạn bè tại đây
+         ========================================================= -->
+    <section class="section invitation-section" id="invitation">
+      <div class="container">
+        <article class="letter-card reveal">
+          <!-- Họa tiết 4 góc thiệp dập nổi tinh tế -->
+          <span class="corner corner--tl" aria-hidden="true"></span>
+          <span class="corner corner--tr" aria-hidden="true"></span>
+          <span class="corner corner--bl" aria-hidden="true"></span>
+          <span class="corner corner--br" aria-hidden="true"></span>
+
+          <!-- Biểu trưng mũ tốt nghiệp & chữ lồng -->
+          <div class="letter-crest" aria-hidden="true">
+            <svg viewBox="0 0 64 40" width="52" height="32" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M32 6L6 17l26 11 26-11L32 6Z" />
+              <path d="M16 21.5V30c0 2.8 7.2 6 16 6s16-3.2 16-6v-8.5" />
+              <path d="M52 19.5V30" />
+              <circle cx="52" cy="31.5" r="1.8" fill="currentColor" stroke="none" />
+            </svg>
+          </div>
+
+          <p class="section-eyebrow">Thư Ngỏ</p>
+          <h2 class="section-title">Lời mời chân thành</h2>
+
+          <div class="ornament-divider" aria-hidden="true">
+            <span class="ornament-line"></span>
+            <span class="ornament-diamond"></span>
+            <span class="ornament-line"></span>
+          </div>
+
+          <p class="letter-salutation">Kính gửi gia đình, thầy cô và những người bạn thân mến,</p>
+
+          <!-- 👉 Lời mời chính từ Vũ Văn Phúc -->
+          <blockquote class="letter-quote">
+            “Văn Phúc xin cảm ơn và trân trọng bạn đã dành chút thời gian quý báu
+            đến tham dự buổi lễ tốt nghiệp của mình ngày hôm nay.”
+          </blockquote>
+
+          <div class="letter-body">
+            <p>
+              Bốn năm thanh xuân tại <strong>Trường Đại học Công nghệ Giao thông vận tải</strong>
+              (2022 – 2026) đã khép lại với biết bao kỷ niệm, những buổi học đầy nhiệt huyết
+              cùng ngành <strong>Hệ thống thông tin</strong> và tình cảm quý giá từ thầy cô, bạn bè.
+            </p>
+            <p>
+              Ngày lễ tốt nghiệp là cột mốc đánh dấu sự trưởng thành trước khi Phúc bước sang
+              một hành trình mới. Sự hiện diện của bạn không chỉ là niềm vui lớn mà còn là
+              món quà tinh thần ý nghĩa nhất dành cho Phúc trong ngày đặc biệt này.
+            </p>
+          </div>
+
+          <div class="letter-signature">
+            <span class="sig-label">Trân trọng &amp; mến chúc sức khỏe,</span>
+            <span class="sig-name">Vũ Văn Phúc</span>
+            <span class="sig-role">Tân Kỹ sư Hệ thống thông tin &bull; 2022 – 2026</span>
+          </div>
+
+          <div class="letter-meta-strip">
+            <div>
+              <span>Thời gian</span>
+              <strong>09:30 &bull; 26/12/2026</strong>
+            </div>
+            <div>
+              <span>Địa điểm</span>
+              <strong>Hội trường lớn tòa A2</strong>
+            </div>
+            <div>
+              <span>Trường</span>
+              <strong>ĐH Công nghệ Giao thông vận tải</strong>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. ĐỒNG HỒ ĐẾM NGƯỢC (Countdown Timer)
+         👉 Chỉnh ngày giờ mục tiêu trong file script.js (EVENT_CONFIG.dateISO)
+         ========================================================= -->
+    <section class="section countdown-section" id="countdown">
+      <div class="countdown-glow" aria-hidden="true"></div>
+      <div class="container countdown-inner">
+        <h2 class="section-title section-title--light reveal">Đếm Ngược Đến Ngày Trọng Đại</h2>
+        <p class="countdown-subtitle reveal" id="countdownStatus">
+          Thứ Bảy, ngày 26 tháng 12 năm 2026 &bull; Lúc 09:30 (GMT+7)
+        </p>
+
+        <div class="countdown-grid reveal reveal-delay-1" role="timer" aria-live="polite" aria-label="Thời gian còn lại đến lễ tốt nghiệp">
+          <div class="countdown-card">
+            <span class="countdown-num" id="cdDays">00</span>
+            <span class="countdown-label">Ngày</span>
+          </div>
+          <span class="countdown-sep" aria-hidden="true">:</span>
+          <div class="countdown-card">
+            <span class="countdown-num" id="cdHours">00</span>
+            <span class="countdown-label">Giờ</span>
+          </div>
+          <span class="countdown-sep" aria-hidden="true">:</span>
+          <div class="countdown-card">
+            <span class="countdown-num" id="cdMinutes">00</span>
+            <span class="countdown-label">Phút</span>
+          </div>
+          <span class="countdown-sep" aria-hidden="true">:</span>
+          <div class="countdown-card">
+            <span class="countdown-num" id="cdSeconds">00</span>
+            <span class="countdown-label">Giây</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. THÔNG TIN CHI TIẾT & BẢN ĐỒ (Event Details & Map)
+         👉 Sửa lịch trình, trang phục gợi ý và link nhúng bản đồ tại đây
+         ========================================================= -->
+    <section class="section details-section" id="details">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2 class="section-title">Thông Tin &amp; Lịch Trình Buổi Lễ</h2>
+          <div class="ornament-divider" aria-hidden="true">
+            <span class="ornament-line"></span>
+            <span class="ornament-diamond"></span>
+            <span class="ornament-line"></span>
+          </div>
+        </div>
+
+        <!-- 3 thẻ thông tin chính -->
+        <div class="info-cards reveal">
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3.5 2" />
+              </svg>
+            </div>
+            <span class="info-label">Thời gian</span>
+            <h3 class="info-value">09:30 &bull; 26/12/2026</h3>
+            <p class="info-note">Thứ Bảy (Phiên Khoa CNTT: 09h30 – 12h00)</p>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <span class="info-label">Địa điểm</span>
+            <h3 class="info-value">Hội trường lớn tòa A2</h3>
+            <p class="info-note">Trường Đại học Công nghệ Giao thông vận tải</p>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2l.9-5.5-4-3.9 5.5-.8L12 3Z" />
+              </svg>
+            </div>
+            <span class="info-label">Trang phục gợi ý</span>
+            <h3 class="info-value">Lịch sự &amp; Thanh lịch</h3>
+            <p class="info-note">Gợi ý: Trắng kem, Xanh Navy hoặc Be</p>
+          </div>
+        </div>
+
+        <!-- Lịch trình & Bản đồ -->
+        <div class="details-split">
+          <!-- Cột trái: Lịch trình (Timeline) -->
+          <div class="timeline-panel reveal">
+            <h3 class="panel-title">Lịch trình buổi lễ</h3>
+            <ol class="timeline">
+              <li class="timeline-item">
+                <span class="timeline-time">
+                  <span>07h15</span>
+                  <span class="timeline-time-end">– 09h30</span>
+                </span>
+                <div class="timeline-marker" aria-hidden="true"></div>
+                <div class="timeline-body">
+                  <h4>Trao bằng Xuất sắc &amp; Sau đại học</h4>
+                  <p>Trao bằng cho các tân tiến sĩ, thạc sĩ và sinh viên tốt nghiệp xếp loại Xuất sắc của các Khoa/Viện.</p>
+                </div>
+              </li>
+              <li class="timeline-item timeline-item--highlight">
+                <span class="timeline-time">
+                  <span>09h30</span>
+                  <span class="timeline-time-end">– 12h00</span>
+                </span>
+                <div class="timeline-marker" aria-hidden="true"></div>
+                <div class="timeline-body">
+                  <h4>Trao bằng các Khoa/Viện</h4>
+                  <p>Trao bằng cho sinh viên Khoa Khoa học ứng dụng, Viện Cơ khí, Khoa Công trình và Khoa Công nghệ thông tin.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Cột phải: Bản đồ Google Maps -->
+          <div class="map-panel reveal reveal-delay-1">
+            <div class="map-frame">
+             
+              <iframe
+                title="Bản đồ chỉ đường đến Trường Đại học Công nghệ Giao thông vận tải - Hội trường lớn tòa A2"
+                src="https://maps.google.com/maps?q=Tr%C6%B0%E1%BB%9Dng%20%C4%90%E1%BA%A1i%20h%E1%BB%8Dc%20C%C3%B4ng%20ngh%E1%BB%87%20Giao%20th%C3%B4ng%20v%E1%BA%ADn%20t%E1%BA%A3i%2C%2054%20Tri%E1%BB%81u%20Kh%C3%BAc%2C%20H%C3%A0%20N%E1%BB%99i&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+
+            <div class="map-footer">
+              <div class="map-address">
+                <span class="map-tag">Hội trường lớn tòa A2</span>
+                <p>Trường Đại học Công nghệ Giao thông vận tải</p>
+              </div>
+              <!-- Nút Chỉ đường dùng chính xác link Google Maps bạn đã cung cấp -->
+              <a
+                href="https://maps.app.goo.gl/qaKVdRXpxQG6GkcV6"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-sm"
+              >
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polygon points="3 11 22 2 13 21 11 13 3 11" />
+                </svg>
+                <span>Chỉ đường</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       6. THÔNG TIN LIÊN HỆ & FOOTER
+       👉 Sửa số điện thoại tại tel:0379587911 và trong script.js
+       ========================================================= -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-inner">
+      <div class="footer-crest reveal" aria-hidden="true">VVP</div>
+      <h2 class="footer-title reveal">Hẹn Gặp Bạn Trong Ngày Đặc Biệt Của Phúc</h2>
+      <p class="footer-text reveal">
+        Nếu cần hỗ trợ chỉ đường hoặc khi đã đến sảnh tòa A2,
+        đừng ngần ngại gọi cho Phúc nhé!
+      </p>
+
+      <div class="contact-card reveal reveal-delay-1">
+        <div class="contact-phone-block">
+          <span class="contact-label">Số điện thoại liên hệ</span>
+          <a href="tel:0379587911" class="contact-phone" aria-label="Gọi Vũ Văn Phúc số 0379587911">
+            0379 587 911
+          </a>
+        </div>
+
+        <div class="contact-actions">
+          <a href="tel:0379587911" class="btn btn-gold">
+            
+            <span>Gọi ngay</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ornament-divider ornament-divider--light reveal" aria-hidden="true">
+        <span class="ornament-line"></span>
+        <span class="ornament-diamond"></span>
+        <span class="ornament-line"></span>
+      </div>
+
+      <p class="footer-thanks reveal">
+        Xin chân thành cảm ơn sự yêu thương và đồng hành của mọi người!
+      </p>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Vũ Văn Phúc</span>
+        <span class="footer-dot" aria-hidden="true">&bull;</span>
+        <span>Trường Đại học Công nghệ Giao thông Vận tải</span>
+        <span class="footer-dot" aria-hidden="true">&bull;</span>
+        <span>Hệ thống thông tin (2022 – 2026)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       NÚT BẬT / TẮT NHẠC NỀN NHẸ NHÀNG
+       👉 Bạn có thể đặt file nhạc riêng tại: assets/audio/background.mp3
+          rồi điền musicFile: 'assets/audio/background.mp3' trong script.js
+       👉 Mặc định trang sẽ tự phát giai điệu piano nhẹ nhàng (Web Audio API)
+       ========================================================= -->
+  <audio id="bgAudio" loop preload="none"></audio>
+
+  <button
+    type="button"
+    class="music-toggle"
+    id="musicToggle"
+    aria-label="Bật nhạc nền nhẹ nhàng"
+    aria-pressed="false"
+    title="Bật / tắt nhạc nền"
+  >
+    <span class="music-bars" aria-hidden="true">
+      <i></i><i></i><i></i>
+    </span>
+    <span class="music-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M9 18V5l12-2v13" />
+        <circle cx="6" cy="18" r="3" />
+        <circle cx="18" cy="16" r="3" />
+      </svg>
+    </span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
